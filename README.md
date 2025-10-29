@@ -40,8 +40,8 @@ Performed using ***Power Query*** to handle missing values, remove duplicates, a
 Several columns contained missing values specifically ***Department, Gender, Salary, Attrition, and Total Compensation***. The missing values accounted for approximately ***2%*** of the dataset.
 
 To address this:
-- For ***Department, Gender, and Attrition***, blank values were replaced with ***“Unknown”***.
-- For ***Salary and Total Compensation***, missing values were filled using the ***average salary and total compensation per department*** to maintain data consistency.
+- For ***Department, Gender, and Attrition***, blank values were replaced with ***“Unknown”***. Instead of removing the missing values, I decided to replace them to maintain data completeness and ensure consistency throughout the dataset.
+- For ***Salary and Total Compensation***, missing values were imputed using the ***average salary and total compensation per department*** to maintain data consistency and accuracy.
 
 The dataset below shows the final version after addressing missing values and standardizing inconsistent data formats.
 <img width="2290" height="1258" alt="image" src="https://github.com/user-attachments/assets/530f76f2-b832-4d77-853a-63704822d03f" />
@@ -73,7 +73,7 @@ I built interactive dashboard using ***Pivot Tables, slicers, and chart*** to ex
 - ***Total Employees***: 2.000 employees across all departments.
 - ***Average Base Salary***: 69563,7695
 - ***Average Total Compensation***: 87240,0335
-- ***Highest Attrition***: The marketing department records the highest attrition, with 70 employees employees leaving, indicating a potential issue in workload, satisfaction, or management.
+- ***Highest Attrition***: The marketing department records the highest attrition, with 70 employees leaving, indicating a potential issue in workload, satisfaction, or management.
 - ***Salary Levels***: Majority of employees fall into medium salary range, followed by Low and High.
 - ***Average Salary by Department***: Certain department such as IT offer higher average salaries compared to others.
 - ***Gender Compoaition***: The company is female-dominated (1,003 females vs. 958 males).
